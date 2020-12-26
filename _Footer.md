@@ -1,1 +1,1 @@
-Todos os nossos trabalhos estão diacordo com as leis do País e com as nomas e diretrizes dos sites parceiros. Temos a direção Jurídica do <br> [**GRUPO BHZHOST SC IMPORTAÇÃO**](https://bhzhost.com.br) - Cowprington@ 2020 -Todos os direitos Reservado.
+Todos os nossos trabalhos estão diacordo com as leis do País e com as nomas e diretrizes dos sites parceiros.<br>Temos a direção Jurídica do <br> [**GRUPO BHZHOST SC IMPORTAÇÃO**](https://bhzhost.com.br) - Cowprington@ 2020 -Todos os direitos Reservado.
